@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "rosTelemetry": true,
+  "websocketCommandFeedback": true,
+  "mqttTelemetry": true,
+  "mqttCommandFeedback": true,
+  "stopHoldsPose": true,
+  "backendRejectsJointLimit": true,
+  "rosMessages": 142,
+  "mqttMessages": 73,
+  "at": "2026-12-14T10:18:30.054Z"
+}

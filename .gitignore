@@ -1,0 +1,21 @@
+# Dependencies and generated artifacts in any demo
+node_modules/
+dist/
+build/
+logs/
+output/
+.playwright-cli/
+*.tsbuildinfo
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Local editor / OS files
+.idea/
+.DS_Store
+Thumbs.db

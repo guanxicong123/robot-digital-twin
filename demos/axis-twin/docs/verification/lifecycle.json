@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "start_command": "npm start",
+  "stop_command": "npm run stop",
+  "ports_released_after_stop": [
+    5173,
+    9090,
+    9001,
+    1883,
+    5273
+  ],
+  "ros_children_exited_cleanly": true,
+  "checked_at": "2026-12-14T18:22:38.8798867+08:00"
+}

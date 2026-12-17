@@ -1,0 +1,8 @@
+### Result
+{"result":"PASS","responsive":[{"width":375,"scroll":375},{"width":768,"scroll":768},{"width":1024,"scroll":1024},{"width":1440,"scroll":1440}],"dialogEscape":true,"status":"ROS 已连接\nMQTT 已连接\n30.5 Hz\n2 ms 前更新\nROS 14 · MQTT 9 包\n仅仿真 · 软件停止"}
+### Ran Playwright code
+```js
+// Run code from scripts/responsive-check.js
+```
+### Events
+- New console entries: .playwright-cli\console-2026-12-14T10-09-07-609Z.log#L56-L76

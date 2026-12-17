@@ -1,0 +1,8 @@
+### Result
+{"result":"PASS","modelLoaded":true,"playback":true,"seekAndSpeed":true,"modelImport":true,"mappingValidation":true,"motionImport":true,"rosCommandAndStop":true,"mqttExecutionAndRecording":true,"disconnectAndReconnect":true,"mobileNoOverflow":true}
+### Ran Playwright code
+```js
+// Run code from scripts/browser-check.js
+```
+### Events
+- New console entries: .playwright-cli\console-2026-12-14T10-09-07-609Z.log#L53-L55
